@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #080808;
+  --color-charcoal: #0F0F0F;
+  --color-surface: #141414;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-ivory: #F5F2EA;
+  --color-muted: #A09C94;
+  --color-champagne: #C6A15B;
+  --color-champagne-light: #D8B774;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #050505;
+    color: #F5F2EA;
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  :focus-visible {
+    outline: 2px solid #C6A15B;
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: "Bahnschrift", "DIN Alternate", "Inter", "Segoe UI", system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* Cinematic black-and-gold canvas: gold stays a restrained accent. */
+.cinematic-page {
+  background-color: #050505;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(198, 154, 69, 0.14), transparent 70%),
+    radial-gradient(ellipse 50% 40% at 100% 45%, rgba(245, 210, 122, 0.06), transparent 75%),
+    radial-gradient(ellipse 50% 40% at 0% 75%, rgba(198, 154, 69, 0.05), transparent 75%);
+  background-attachment: fixed;
+}
+
+.cinematic-section {
+  background-color: transparent;
+}
+
+/* Thin architectural gold light strips framing the hero */
+.cinematic-hero::before,
+.cinematic-hero::after {
+  content: '';
+  position: absolute;
+  top: 8%;
+  bottom: 6%;
+  width: 1px;
+  background: linear-gradient(
+    180deg,
+    transparent,
+    rgba(198, 154, 69, 0.5) 30%,
+    rgba(245, 210, 122, 0.28) 60%,
+    transparent
+  );
+  pointer-events: none;
+}
+
+.cinematic-hero::before {
+  left: clamp(12px, 4vw, 64px);
+}
+
+.cinematic-hero::after {
+  right: clamp(12px, 4vw, 64px);
+}
+
+/* Cinematic grade that unifies the launch film with the black-and-gold showroom */
+.hero-film-grade {
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 60% 55% at 50% 40%, rgba(245, 210, 122, 0.08), transparent 70%),
+    linear-gradient(180deg, rgba(5, 5, 5, 0.18) 0%, rgba(5, 5, 5, 0.04) 45%, rgba(5, 5, 5, 0.6) 100%);
+}
+
+.panel-surface {
+  background: rgba(15, 15, 15, 0.90);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  backdrop-filter: blur(12px);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(198, 161, 91, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(198, 161, 91, 0.6);
+}

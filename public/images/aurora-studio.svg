@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4e3e22"/>
+      <stop offset="50%" stop-color="#f1d9a6"/>
+      <stop offset="100%" stop-color="#4e3e22"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="#070709"/>
+  <rect x="280" y="130" width="640" height="10" rx="5" fill="url(#rim)" opacity="0.85"/>
+  <path d="M260 450 L315 365 L445 318 L755 318 L885 365 L940 450 L910 490 L290 490 Z" fill="#13151b" stroke="url(#rim)" stroke-width="3"/>
+  <path d="M315 405 L440 418" stroke="#dceeff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M885 405 L760 418" stroke="#dceeff" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="600" cy="525" rx="360" ry="26" fill="#000000" opacity="0.75"/>
+  <text x="64" y="88" fill="#c8a96e" font-family="sans-serif" font-size="16" letter-spacing="6">ATELIER // FRONT ELEVATION LIGHTING STUDY</text>
+  <text x="64" y="655" fill="#9a9da6" font-family="sans-serif" font-size="14" letter-spacing="3">AURORA CHAMPAGNE METALLIC • TRACK WIDTH 2,020 MM</text>
+</svg>

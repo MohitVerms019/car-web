@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <rect width="1200" height="720" fill="#08090c"/>
+  <rect x="250" y="175" width="700" height="370" rx="20" fill="#12141a" stroke="#2d3039" stroke-width="2"/>
+  <rect x="330" y="235" width="220" height="250" rx="14" fill="#1c1e24" stroke="#c8a96e" stroke-width="2"/>
+  <rect x="650" y="235" width="220" height="250" rx="14" fill="#1c1e24" stroke="#c8a96e" stroke-width="2"/>
+  <rect x="570" y="215" width="60" height="290" rx="8" fill="#d4a84f" opacity="0.82"/>
+  <line x1="300" y1="210" x2="900" y2="510" stroke="#c8a96e" stroke-width="6" opacity="0.7"/>
+  <line x1="900" y1="210" x2="300" y2="510" stroke="#c8a96e" stroke-width="6" opacity="0.7"/>
+  <text x="64" y="88" fill="#c8a96e" font-family="sans-serif" font-size="16" letter-spacing="6">POWERTRAIN // 6.5L NA V12 + AXIAL-FLUX HYBRID</text>
+  <text x="64" y="655" fill="#9a9da6" font-family="sans-serif" font-size="14" letter-spacing="3">1,180 HP COMBINED • 9,200 RPM REDLINE</text>
+</svg>

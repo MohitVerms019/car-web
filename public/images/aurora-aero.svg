@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <rect width="1200" height="720" fill="#090a0d"/>
+  <g opacity="0.22" stroke="#c8a96e" stroke-width="1">
+    <path d="M80 280 C340 280, 480 180, 740 190 C920 198, 1040 250, 1140 230"/>
+    <path d="M80 330 C320 330, 480 215, 760 225 C940 232, 1040 285, 1140 268"/>
+    <path d="M80 385 C300 385, 450 280, 760 295 C940 302, 1030 335, 1140 325"/>
+    <path d="M80 480 L1140 480"/>
+  </g>
+  <path d="M210 465 L270 360 L480 325 L615 260 L820 262 L970 340 L1035 415 L1005 465 Z" fill="#14161c" stroke="#c8a96e" stroke-width="2.5"/>
+  <path d="M185 300 L315 280 L300 325" stroke="#e2c994" stroke-width="4" stroke-linecap="round"/>
+  <rect x="170" y="294" width="150" height="12" rx="4" fill="#c8a96e"/>
+  <text x="64" y="88" fill="#c8a96e" font-family="sans-serif" font-size="16" letter-spacing="6">AERODYNAMICS // ACTIVE VENTURI &amp; SWAN-NECK WING</text>
+  <text x="64" y="655" fill="#9a9da6" font-family="sans-serif" font-size="14" letter-spacing="3">PEAK DOWNFORCE 640 KG • DRAG COEFFICIENT 0.29 CD</text>
+</svg>

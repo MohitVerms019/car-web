@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#1e2028"/>
+      <stop offset="100%" stop-color="#08080a"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8c6e3b"/>
+      <stop offset="50%" stop-color="#e5c88e"/>
+      <stop offset="100%" stop-color="#9e7f48"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <ellipse cx="600" cy="515" rx="440" ry="38" fill="#000000" opacity="0.72"/>
+  <path d="M170 435 L235 350 L435 310 L565 250 L785 252 L935 315 L1035 375 L1015 445 L885 450 L850 385 L745 385 L710 450 L435 450 L400 385 L295 385 L260 450 Z" fill="#17191f" stroke="url(#gold)" stroke-width="3"/>
+  <path d="M445 312 L565 256 L775 258 L890 315 Z" fill="#0d0f14" stroke="#c8a96e" stroke-width="1.5" opacity="0.85"/>
+  <circle cx="348" cy="442" r="68" fill="#0c0d10" stroke="#c8a96e" stroke-width="2.5"/>
+  <circle cx="348" cy="442" r="44" fill="none" stroke="#8d96a3" stroke-width="2"/>
+  <circle cx="798" cy="442" r="72" fill="#0c0d10" stroke="#c8a96e" stroke-width="2.5"/>
+  <circle cx="798" cy="442" r="46" fill="none" stroke="#8d96a3" stroke-width="2"/>
+  <path d="M985 376 L1032 384" stroke="#dceeff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M172 390 L218 386" stroke="#ff2938" stroke-width="4" stroke-linecap="round"/>
+  <text x="64" y="88" fill="#c8a96e" font-family="sans-serif" font-size="16" letter-spacing="6">AURORA V12-E // EXTERIOR PROFILE</text>
+  <text x="64" y="655" fill="#9a9da6" font-family="sans-serif" font-size="14" letter-spacing="3">MONOCOQUE SILHOUETTE • WHEELBASE 2,740 MM</text>
+</svg>
