@@ -97,7 +97,6 @@ function CinematicAmbience({ animated }) {
   );
 
   // Throttled (~11fps) updates: slow cinematic shifts without a heavy render loop.
-  // The scene uses frameloop="demand", so a scheduler drives the subtle motion.
   useEffect(() => {
     if (!animated) return undefined;
     const startedAt = performance.now();

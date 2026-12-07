@@ -85,7 +85,7 @@ export default function CarScene({
         <Canvas
           shadows={graphicsQuality !== 'low'}
           dpr={dpr}
-          frameloop="demand"
+          frameloop="always"
           camera={{ position: [4.2, 1.75, 4.35], fov: 38, near: 0.1, far: 60 }}
           gl={{
             antialias: graphicsQuality !== 'low',

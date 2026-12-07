@@ -22,6 +22,7 @@ import {
 } from '../data/configurations';
 import { CINEMATIC_CLIPS } from '../data/clips';
 import { playUiClickCue } from '../utils/sound';
+import { prefersReducedMotion } from '../utils/webgl';
 
 const TABS = [
   { id: 'exterior', label: 'Exterior' },
@@ -242,6 +243,7 @@ export default function Configurator() {
             className="h-[46vh] min-h-[380px] w-full lg:h-[58vh]"
             canvasRefExternal={canvasRef}
             interactiveModel={false}
+            autoRotateOverride={!prefersReducedMotion()}
           />
 
           <div className="rounded-sm border border-white/10 bg-[#0F0F0F] p-4">

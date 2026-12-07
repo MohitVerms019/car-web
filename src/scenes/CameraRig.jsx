@@ -48,7 +48,11 @@ export default function CameraRig({ enableControls = true, autoRotateOverride = 
         controlsRef.current.update();
       }
       const dist = camera.position.distanceTo(anim.targetPos);
-      if (dist < 0.025) {
+      // Threshold must exceed the equilibrium distance where auto-rotate's
+      // per-frame tangential drift balances the lerp pull (~0.09 units);
+      // otherwise this animation never completes and pins the camera,
+      // cancelling auto-rotate entirely.
+      if (dist < 0.15) {
         camera.position.copy(anim.targetPos);
         if (controlsRef.current) {
           controlsRef.current.target.copy(anim.targetLook);
